@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Onboarding Sueñolar | Porta Solutions</title>
+    <title>Propuesta de Mejora RDC | Porta Solutions</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -23,6 +23,10 @@
             --verde-check: #10B981;
             --amber-400: #FBBF24;
             --amber-500: #F59E0B;
+            --converso-orange: #FF5500;
+            --teal-dark: #047857;
+            --whatsapp-dark: #128C7E;
+            --whatsapp-green: #25D366;
         }
 
         /* ================================================================ 
@@ -77,6 +81,14 @@
             flex-shrink: 0;
         }
 
+        .slide-header.whatsapp {
+            background: linear-gradient(135deg, #0a3d2e 0%, var(--whatsapp-dark) 55%, var(--whatsapp-green) 100%);
+        }
+
+        .slide-header.converso {
+            background: linear-gradient(135deg, #1a1a1a 0%, #333 55%, #444 100%);
+        }
+
         .slide-header-left {
             display: flex;
             align-items: center;
@@ -108,6 +120,14 @@
             font-size: 1em;
         }
 
+        .slide-number.whatsapp {
+            color: var(--whatsapp-green);
+        }
+
+        .slide-number.converso {
+            color: var(--converso-orange);
+        }
+
         .slide-footer {
             background: var(--beige-claro);
             padding: 9px 55px;
@@ -116,6 +136,16 @@
             color: var(--texto-secundario);
             text-align: center;
             flex-shrink: 0;
+        }
+
+        .slide-footer.whatsapp {
+            border-top-color: var(--whatsapp-green);
+            background: #f0fdf6;
+        }
+
+        .slide-footer.converso {
+            border-top-color: var(--converso-orange);
+            background: #fff8f5;
         }
 
         /* ================================================================ 
@@ -143,6 +173,24 @@
             margin-bottom: 14px;
             padding-bottom: 10px;
             border-bottom: 4px solid var(--naranja-base);
+        }
+
+        .slide-title.whatsapp {
+            background: none;
+            -webkit-background-clip: unset;
+            background-clip: border-box;
+            -webkit-text-fill-color: #25d366;
+            color: #25d366;
+            border-bottom-color: var(--whatsapp-green);
+        }
+
+        .slide-title.converso {
+            background: none;
+            -webkit-background-clip: unset;
+            background-clip: border-box;
+            -webkit-text-fill-color: var(--converso-orange);
+            color: var(--converso-orange);
+            border-bottom-color: var(--converso-orange);
         }
 
         .slide-subtitle {
@@ -199,6 +247,40 @@
             justify-content: center;
             width: auto;
             object-fit: contain;
+        }
+
+        .cover-logos-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 26px;
+            margin: 0 auto 28px;
+            width: fit-content;
+            max-width: 100%;
+        }
+
+        .cover-logo-porta {
+            height: 58px;
+            width: auto;
+            object-fit: contain;
+            background: transparent;
+        }
+
+        .cover-logo-rdc {
+            height: 56px;
+            width: auto;
+            object-fit: contain;
+            background: white;
+            padding: 8px 16px;
+            border-radius: 12px;
+        }
+
+        .cover-logo-divider {
+            width: 2px;
+            height: 54px;
+            background: rgba(255, 255, 255, 0.45);
+            border-radius: 2px;
+            flex-shrink: 0;
         }
 
         .cover-title {
@@ -302,6 +384,11 @@
             color: var(--naranja-base);
         }
 
+        .check.wapp {
+            background: rgba(37, 211, 102, 0.15);
+            color: var(--whatsapp-dark);
+        }
+
         /* ================================================================ 
            HIGHLIGHT BOXES Y RECUADROS 
            ================================================================ */
@@ -313,6 +400,14 @@
             text-align: center;
             -webkit-print-color-adjust: exact;
             print-color-adjust: exact;
+        }
+
+        .highlight-box.whatsapp {
+            background: linear-gradient(135deg, var(--whatsapp-dark), var(--whatsapp-green));
+        }
+
+        .highlight-box.converso {
+            background: linear-gradient(135deg, #1a1a1a, #444);
         }
 
         .highlight-box h3 {
@@ -331,6 +426,11 @@
             border-left: 4px solid var(--lila-principal);
             padding: 16px 18px;
             border-radius: 8px;
+        }
+
+        .feature-module.converso {
+            border-left-color: var(--converso-orange);
+            background: linear-gradient(135deg, rgba(255, 85, 0, 0.06), rgba(255, 85, 0, 0.02));
         }
 
         .feature-module h4 {
@@ -356,6 +456,67 @@
             border-radius: 4px;
             font-size: 0.7em;
             font-weight: 600;
+        }
+
+        .module-badge.converso {
+            background: var(--converso-orange);
+        }
+
+        .module-badge.orange {
+            background: var(--naranja-base);
+        }
+
+        .hero-bg-wapp {
+            background: linear-gradient(135deg, #075E54 0%, var(--whatsapp-dark) 28%, var(--whatsapp-green) 60%, #34d399 100%) !important;
+        }
+
+        .hero-bg-converso {
+            background: linear-gradient(135deg, #5a2a1a 0%, #8b3a1a 28%, var(--converso-orange) 60%, #ff7733 100%) !important;
+        }
+
+        .hero-separator {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 30px 60px;
+            max-width: 1000px;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .hero-tagline {
+            font-size: 0.75em;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            opacity: 0.88;
+        }
+
+        .hero-title {
+            color: white;
+            font-size: 2.2em;
+            font-weight: 800;
+            margin-bottom: 8px;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-desc {
+            font-size: 0.86em;
+            line-height: 1.45;
+            max-width: 760px;
+            margin: 0 auto;
+            opacity: 0.92;
         }
 
         /* ================================================================ 
@@ -849,6 +1010,24 @@
                 width: auto;
             }
 
+            .cover-logos-row {
+                gap: 14px;
+                margin-bottom: 20px;
+            }
+
+            .cover-logo-porta {
+                height: 36px;
+            }
+
+            .cover-logo-rdc {
+                height: 34px;
+                padding: 6px 10px;
+            }
+
+            .cover-logo-divider {
+                height: 34px;
+            }
+
             .cover-title {
                 font-size: 1.2em;
                 line-height: 1.3;
@@ -1033,6 +1212,19 @@
                 height: 50px;
             }
 
+            .cover-logo-porta {
+                height: 28px;
+            }
+
+            .cover-logo-rdc {
+                height: 26px;
+                padding: 4px 8px;
+            }
+
+            .cover-logo-divider {
+                height: 26px;
+            }
+
             .comparison-item span {
                 font-size: 0.75em !important;
             }
@@ -1132,17 +1324,18 @@
         <svg class="hero-decor" style="top:200px;right:60px;width:70px;height:70px;" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/></svg>
 
         <div class="cover-content">
-            <img src="suenolar.png" alt="Sueñolar" class="cover-logo">
-
-            <div style="margin-bottom:16px;">
-                <span class="amber-badge">Bienvenido al equipo</span>
+            <div class="cover-logos-row">
+                <img src="logotipo_blanco.png" alt="Porta" class="cover-logo-porta">
+                <div class="cover-logo-divider"></div>
+                <img src="logoRDC.png" alt="Ruben Dario Comercial" class="cover-logo-rdc">
             </div>
 
-            <h1 class="cover-title">Onboarding de Proyecto<br>Sueñolar + Porta</h1>
+
+            <h1 class="cover-title">Propuesta de Mejora Ruben Dario Comercial</h1>
 
             <p class="cover-subtitle">
-                Conoce el equipo, los objetivos y el estado actual de tu implementación<br>
-                Porta Solutions | 2026
+                Analisis detallado de la experiencia actual del usuario en la web.<br>
+                Identificacion de problemas, oportunidades de crecimiento y soluciones concretas.
             </p>
 
             <p style="font-size:0.9em;color:rgba(255,255,255,0.75);margin-top:32px;">Tu proyecto, nuestro compromiso — porta.</p>
@@ -1155,29 +1348,32 @@
         <div class="slide-header">
             <div class="slide-header-left">
                 <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Sueñolar | Responsable de Experiencia de Cliente</span>
+                <span class="slide-header-text">Ruben Dario Comercial | Diagnostico de Auditoria UX</span>
             </div>
-            <span class="slide-number">03</span>
+            <span class="slide-number">02</span>
         </div>
 
         <div class="slide-content" style="padding:20px 55px;">
-            <h2 class="slide-title" style="margin-bottom:12px;">Luz Ohinggins: Tu CX Manager</h2>
-            <p class="slide-subtitle">Punto de contacto estratégico para el proyecto Sueñolar</p>
+            <h2 class="slide-title" style="margin-bottom:12px;">Diagnostico de la experiencia actual</h2>
+            <p class="slide-subtitle">Principales hallazgos de la auditoria UX de la web de RDC</p>
 
             <div style="display:flex;gap:26px;align-items:flex-start;flex:1;">
-                <!-- FOTO Y DATOS -->
-                <div style="flex:0 0 220px;display:flex;flex-direction:column;align-items:center;gap:14px;">
-                    <div style="width:185px;height:185px;border-radius:50%;overflow:hidden;border:5px solid var(--lila-principal);box-shadow:0 8px 30px rgba(82,40,131,0.25);background:#f0f0f0;display:flex;align-items:center;justify-content:center;font-size:0.75em;color:#999;">
-                        <img src="Luz.png" alt="Luz Ohinggins" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+                <!-- RESUMEN DIAGNOSTICO -->
+                <div style="flex:0 0 260px;display:flex;flex-direction:column;align-items:stretch;gap:10px;">
+                    <div style="background:linear-gradient(135deg,var(--lila-principal),var(--purpura-medio));color:white;padding:14px 14px;border-radius:12px;text-align:center;">
+                        <h3 style="font-size:0.95em;margin:0 0 4px 0;">Auditoria UX RDC</h3>
+                        <p style="font-size:0.72em;line-height:1.45;margin:0;opacity:0.95;">Hallazgos priorizados para mejorar conversion, usabilidad y confianza en compra.</p>
                     </div>
-                    <div style="text-align:center;width:100%;">
-                        <h3 style="color:var(--lila-principal);font-size:1.15em;font-weight:800;margin-bottom:6px;">Luz Ohinggins</h3>
-                        <div style="background:linear-gradient(135deg,var(--lila-principal),var(--purpura-medio));color:white;padding:4px 12px;border-radius:20px;font-size:0.68em;font-weight:600;display:inline-block;-webkit-print-color-adjust:exact;print-color-adjust:exact;line-height:1.3;">Responsable CX<br>del Proyecto</div>
+                    <div style="background:rgba(82,40,131,0.05);border-radius:10px;padding:10px 12px;border:1px solid rgba(82,40,131,0.1);">
+                        <div style="font-size:0.7em;color:var(--texto-secundario);line-height:1.6;">
+                            <div style="color:var(--lila-principal);font-weight:700;margin-bottom:3px;">Enfoque</div>
+                            <div>Diagnostico + estabilizacion + evolucion comercial.</div>
+                        </div>
                     </div>
-                    <div style="background:rgba(82,40,131,0.05);border-radius:10px;padding:9px 12px;width:100%;text-align:center;border:1px solid rgba(82,40,131,0.1);">
-                        <div style="font-size:0.62em;color:var(--texto-secundario);line-height:1.5;">
-                            <div style="color:var(--lila-principal);font-weight:700;margin-bottom:3px;">Client Success<br>Manager</div>
-                            <div>Porta — Desarrollo<br>Sueñolar</div>
+                    <div style="background:rgba(238,123,28,0.07);border-radius:10px;padding:10px 12px;border:1px solid rgba(238,123,28,0.2);">
+                        <div style="font-size:0.7em;color:var(--texto-secundario);line-height:1.6;">
+                            <div style="color:var(--naranja-base);font-weight:700;margin-bottom:3px;">Objetivo</div>
+                            <div>Aumentar claridad, navegacion y conversion del eCommerce.</div>
                         </div>
                     </div>
                 </div>
@@ -1187,485 +1383,380 @@
                     <!-- PÁRRAFO MACRO -->
                     <div style="background:linear-gradient(135deg,rgba(82,40,131,0.06),rgba(238,123,28,0.04));border-radius:12px;padding:13px 16px;border:2px solid rgba(82,40,131,0.1);">
                         <p style="font-size:0.8em;color:var(--texto-principal);line-height:1.65;margin:0;">
-                            Luz es tu punto de contacto estratégico dentro del equipo de Porta. <strong style="color:var(--lila-principal);">Tiene una mirada completa sobre tu proyecto Sueñolar:</strong> conoce todo lo contratado, lo que funciona, lo que podría mejorarse y las oportunidades para explorar juntos.
+                            Detectamos oportunidades concretas para comunicar mejor la propuesta de valor, facilitar la navegacion y optimizar puntos criticos del recorrido de compra en RDC.
                         </p>
                     </div>
 
                     <!-- DOS COLUMNAS -->
                     <div class="two-columns" style="gap:20px;flex:1;margin-top:1px;">
-                        <!-- LO QUE HACE LIGHT -->
+                        <!-- HALLAZGOS PRINCIPALES -->
                         <div style="background:white;border:2px solid rgba(82,40,131,0.1);border-radius:10px;padding:24px 26px;border-top:3px solid var(--lila-principal);">
-                            <h4 style="font-size:1.22em;color:var(--lila-principal);margin-bottom:18px;font-weight:700;">✨ Sus responsabilidades</h4>
-                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:1.22em;">Contacto periódico sobre el estado del proyecto</span></div>
-                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:1.22em;">Coordinación entre tu equipo y Porta</span></div>
-                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:1.22em;">Detección temprana de problemas</span></div>
-                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:1.22em;">Comunicación sobre novedades y cambios</span></div>
-                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:1.22em;">Garantía de entregas en tiempos acordados</span></div>
+                            <h4 style="font-size:1.02em;color:var(--lila-principal);margin-bottom:14px;font-weight:700;">Hallazgos de auditoria UX</h4>
+                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:0.9em;">Claridad y propuesta de valor: puede comunicarse mejor que ofrece RDC y por que comprar aqui.</span></div>
+                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:0.9em;">Navegacion: menus y categorias pueden optimizarse para encontrar productos mas rapido.</span></div>
+                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:0.9em;">Buscador: oportunidad de autocompletado y filtros inteligentes.</span></div>
+                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:0.9em;">Catalogo y productos: unificar tamanos de imagenes y carruseles.</span></div>
+                            <div class="comparison-item"><div class="check purple">✓</div><span style="font-size:0.9em;">Checkout: mejorar visualizacion de mapas y sucursales.</span></div>
                         </div>
 
-                        <!-- VALOR AGREGADO -->
+                        <!-- OPORTUNIDADES DE MEJORA -->
                         <div style="background:white;border:2px solid rgba(238,123,28,0.12);border-radius:10px;padding:24px 26px;border-top:3px solid var(--naranja-base);">
-                            <h4 style="font-size:1.22em;color:var(--naranja-base);margin-bottom:18px;font-weight:700;">📈 Valor para tu equipo</h4>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:1.22em;"><strong>Un referente único</strong>: no múltiples contactos</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:1.22em;"><strong>Visión integral</strong>: conoce todo el proyecto</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:1.22em;"><strong>Proactiva</strong>: anticipa problemas</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:1.22em;"><strong>Coordinadora</strong>: sincroniza equipos</span></div>
+                            <h4 style="font-size:1.02em;color:var(--naranja-base);margin-bottom:14px;font-weight:700;">Oportunidades de mejora</h4>
+                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:0.9em;">Homogeneizar imagenes y carruseles para un catalogo mas atractivo.</span></div>
+                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:0.9em;">Optimizar buscador y filtros para reducir friccion de navegacion.</span></div>
+                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:0.9em;">Mejorar experiencia de checkout y panel administrativo.</span></div>
+                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:0.9em;">Reforzar confianza con reseñas, sellos de seguridad y testimonios.</span></div>
+                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.1);color:var(--naranja-base);font-size:0.8em;">▸</div><span style="font-size:0.9em;">Optimizar boton de WhatsApp para mejor visibilidad y contacto.</span></div>
                         </div>
                     </div>
 
                     <!-- HIGHLIGHT -->
                     <div class="highlight-box" style="padding:12px 16px;margin-top:8px;text-align:center;">
-                        <p style="font-size:0.78em;margin:0;line-height:1.6;"><strong>Luz es tu garantía:</strong> que tu proyecto avance con claridad, precisión y el compromiso de Porta atrás.</p>
+                        <p style="font-size:0.78em;margin:0;line-height:1.6;"><strong>Diagnostico claro:</strong> sabemos que corregir, en que orden y como impacta en experiencia y conversion.</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="slide-footer">Sueñolar | Responsible de CX | porta.com.py</div>
+        <div class="slide-footer">RDC | Diagnostico UX | porta.com.py</div>
     </div>
     <div class="slide">
         <div class="slide-header">
             <div class="slide-header-left">
                 <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Porta | Límites Claros del Rol</span>
+                <span class="slide-header-text">Ruben Dario Comercial | Confianza y Usabilidad</span>
             </div>
             <span class="slide-number">03</span>
         </div>
 
         <div class="slide-content" style="display:flex;flex-direction:column;justify-content:center;align-items:center;padding:40px 55px;">
-            <h2 class="slide-title">Alcance de mi rol</h2>
+            <h2 class="slide-title">Confianza, contacto y administracion</h2>
 
             <div class="highlight-box" style="padding:40px 45px;margin-top:20px;text-align:center;flex:1;display:flex;flex-direction:column;justify-content:center;max-width:700px;">
                 <!-- Forzar texto en blanco dentro del recuadro para mejor contraste sobre el degradado -->
-                <h3 style="font-size:1.1em;margin-bottom:20px;text-align:center;color:rgba(255,255,255,0.98);font-weight:700;">Límites claros de mi rol</h3>
+                <h3 style="font-size:1.1em;margin-bottom:20px;text-align:center;color:rgba(255,255,255,0.98);font-weight:700;">Puntos de mejora detectados</h3>
                 <p style="font-size:0.95em;margin-bottom:16px;line-height:1.8;color:rgba(255,255,255,0.95);">
-                    No reemplazo tus equipos internos ni tomo decisiones que corresponden a tu organización. No ejecuto tácticas operativas diarias (eso lo hacen los especialistas de Porta), ni tengo poder de decisión presupuestaria en Porta.
+                    El panel administrativo y la gestion de contenido pueden simplificarse para facilitar manejo de imagenes, pop-ups, cupones y secciones del sitio. Esto reduce errores operativos y mejora la velocidad de actualizacion comercial.
                 </p>
                 <p style="font-size:0.95em;line-height:1.8;margin:0;color:rgba(255,255,255,0.95);">
-                    <strong style="color:rgba(255,255,255,1);font-size:1.02em;">Soy tu nexo estratégico y tu defensor dentro de Porta</strong>, asegurando que tu voz sea escuchada y tus necesidades sean priorizadas. Trabajamos juntos para que tus objetivos de CX se conviertan en realidad, respetando estructuras, procesos y presupuestos establecidos.
+                    <strong style="color:rgba(255,255,255,1);font-size:1.02em;">Tambien reforzaremos confianza y usabilidad</strong>: reseñas, sellos de seguridad, testimonios y optimizacion del contacto por WhatsApp para guiar al usuario con mas claridad en toda la web.
                 </p>
             </div>
         </div>
 
-        <div class="slide-footer">porta. | Claridad del Rol | porta.com.py</div>
+        <div class="slide-footer">RDC | Confianza y Usabilidad | porta.com.py</div>
     </div>
 
+
     <!-- ====================================================
-         SLIDE 3: PROJECT MANAGER - ANALIA RIVAROLA
+         SLIDE NUEVO: AJUSTE DE CATALOGO
          ==================================================== -->
     <div class="slide">
         <div class="slide-header">
             <div class="slide-header-left">
                 <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Sueñolar | Project Manager</span>
+                <span class="slide-header-text">Ruben Dario Comercial | Oportunidades inmediatas</span>
             </div>
             <span class="slide-number">04</span>
         </div>
 
-        <div class="slide-content" style="padding:20px 55px;">
-            <h2 class="slide-title" style="margin-bottom:12px;">Analia Rivarola: Tu Project Manager</h2>
-            <p class="slide-subtitle">Coordinación, seguimiento y ejecución del proyecto</p>
+        <div class="slide-content">
+            <h2 class="slide-title">Oportunidades priorizadas de mejora</h2>
+            <p class="slide-subtitle">Acciones concretas para ordenar navegacion, contenido y experiencia de compra</p>
 
-            <div style="display:flex;gap:26px;align-items:flex-start;flex:1;">
-                <!-- FOTO Y DATOS -->
-                <div style="flex:0 0 220px;display:flex;flex-direction:column;align-items:center;gap:14px;">
-                    <div style="width:185px;height:185px;border-radius:50%;overflow:hidden;border:5px solid var(--naranja-base);box-shadow:0 8px 30px rgba(238,123,28,0.25);background:#f0f0f0;display:flex;align-items:center;justify-content:center;font-size:0.75em;color:#999;">
-                        <img src="perfil analia.png" alt="Analia Rivarola" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
-                    </div>
-                    <div style="text-align:center;width:100%;">
-                        <h3 style="color:var(--naranja-base);font-size:1.15em;font-weight:800;margin-bottom:6px;">Analia Rivarola</h3>
-                        <div style="background:linear-gradient(135deg,var(--naranja-base),#ff9040);color:white;padding:4px 12px;border-radius:20px;font-size:0.68em;font-weight:600;display:inline-block;-webkit-print-color-adjust:exact;print-color-adjust:exact;line-height:1.3;">Project Manager<br>Sueñolar</div>
-                    </div>
-                    <div style="background:rgba(238,123,28,0.05);border-radius:10px;padding:9px 12px;width:100%;text-align:center;border:1px solid rgba(238,123,28,0.1);">
-                        <div style="font-size:0.62em;color:var(--texto-secundario);line-height:1.5;">
-                            <div style="color:var(--naranja-base);font-weight:700;margin-bottom:3px;">Gestión de<br>Proyectos</div>
-                            <div>Porta — Coordinación<br>de Desarrollo</div>
-                        </div>
-                    </div>
+            <div class="two-columns" style="gap:20px;flex:1;align-items:start;">
+                <div style="background:rgba(82,40,131,0.05);border:2px solid rgba(82,40,131,0.14);border-radius:12px;padding:18px 20px;">
+                    <h3 style="font-size:1em;color:var(--lila-principal);margin-bottom:10px;">Frentes de accion UX</h3>
+                    <p style="font-size:0.84em;line-height:1.7;color:var(--texto-principal);margin:0;">
+                        Priorizaremos mejoras en claridad de propuesta de valor, arquitectura de informacion y consistencia visual del catalogo para que el usuario encuentre rapido, confie mas y convierta mejor.
+                    </p>
                 </div>
 
-                <!-- CONTENIDO -->
-                <div style="flex:1;display:flex;flex-direction:column;gap:12px;justify-content:center;">
-                    <!-- PÁRRAFO MACRO -->
-                    <div style="background:linear-gradient(135deg,rgba(238,123,28,0.08),rgba(82,40,131,0.04));border-radius:12px;padding:13px 16px;border:2px solid rgba(238,123,28,0.12);">
-                        <p style="font-size:0.8em;color:var(--texto-principal);line-height:1.65;margin:0;">
-                            Analia es la columna vertebral operativa del proyecto. <strong style="color:var(--naranja-base);">Coordina, sincroniza y asegura que todo avance dentro de los plazos y estándares de calidad establecidos.</strong> Su rol es garantizar que las decisiones se ejecuten y que tengas claridad en cada paso.
-                        </p>
-                    </div>
-
-                    <!-- DOS COLUMNAS -->
-                    <div class="two-columns" style="gap:20px;flex:1;margin-top:1px;">
-                        <!-- RESPONSABILIDADES -->
-                        <div style="background:white;border:2px solid rgba(238,123,28,0.15);border-radius:10px;padding:24px 26px;border-top:3px solid var(--naranja-base);">
-                            <h4 style="font-size:1.22em;color:var(--naranja-base);margin-bottom:18px;font-weight:700;">📋 Responsabilidades</h4>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">✓</div><span style="font-size:1.22em;">Coordinar solicitudes del cliente</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">✓</div><span style="font-size:1.22em;">Actuar como nexo entre equipos</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">✓</div><span style="font-size:1.22em;">Asignar tareas al equipo</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">✓</div><span style="font-size:1.22em;">Hacer seguimiento del progreso</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">✓</div><span style="font-size:1.22em;">Comunicar avances y gestionar expectativas</span></div>
-                        </div>
-
-                        <!-- GARANTÍA -->
-                        <div style="background:white;border:2px solid rgba(238,123,28,0.15);border-radius:10px;padding:24px 26px;border-top:3px solid var(--naranja-base);">
-                            <h4 style="font-size:1.22em;color:var(--naranja-base);margin-bottom:18px;font-weight:700;">🎯 Su garantía</h4>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">▸</div><span style="font-size:1.22em;"><strong>Precisión</strong>: cada tarea, bien hecha</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">▸</div><span style="font-size:1.22em;"><strong>Plazos</strong>: entregas dentro de tiempo</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">▸</div><span style="font-size:1.22em;"><strong>Transparencia</strong>: claridad total</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">▸</div><span style="font-size:1.22em;"><strong>Coordinación</strong>: equipos alineados</span></div>
-                            <div class="comparison-item"><div class="check orange" style="background:rgba(238,123,28,0.12);color:var(--naranja-base);">▸</div><span style="font-size:1.22em;"><strong>Calidad</strong>: estándares cumplidos</span></div>
-                        </div>
-                    </div>
-
-                    <!-- HIGHLIGHT -->
-                    <div class="highlight-box" style="padding:12px 16px;margin-top:8px;text-align:center;background:linear-gradient(135deg,var(--naranja-base),#ff9040);">
-                        <p style="font-size:0.78em;margin:0;line-height:1.6;"><strong>Analia es tu garantía:</strong> proyecto bajo control, con precisión y en el tiempo acordado.</p>
-                    </div>
+                <div style="background:rgba(238,123,28,0.05);border:2px solid rgba(238,123,28,0.16);border-radius:12px;padding:18px 20px;">
+                    <h3 style="font-size:1em;color:var(--naranja-base);margin-bottom:10px;">Impacto esperado</h3>
+                    <div class="comparison-item"><div class="check purple">✓</div><span>Navegacion mas simple y busqueda mas efectiva.</span></div>
+                    <div class="comparison-item"><div class="check purple">✓</div><span>Catalogo ordenado con imagenes y carruseles homogeneos.</span></div>
+                    <div class="comparison-item"><div class="check orange">▸</div><span>Checkout mas claro con informacion de sucursales y mapas visibles.</span></div>
+                    <div class="comparison-item"><div class="check orange">▸</div><span>Gestion interna mas agil en panel administrativo y contenidos.</span></div>
                 </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top:18px;">
+                <p style="font-size:0.82em;line-height:1.6;margin:0;"><strong>Resultado esperado:</strong> experiencia mas clara, confiable y orientada a conversion para RDC.</p>
             </div>
         </div>
 
-        <div class="slide-footer">Sueñolar | Project Manager | porta.com.py</div>
+        <div class="slide-footer">RDC | Oportunidades de Mejora | porta.com.py</div>
     </div>
 
     <!-- ====================================================
-         SLIDE 4: DREAM TEAM
+         SLIDE NUEVO: MODULO DESCUENTOS
          ==================================================== -->
     <div class="slide">
         <div class="slide-header">
             <div class="slide-header-left">
                 <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Sueñolar | Dream Team</span>
+                <span class="slide-header-text">Ruben Dario Comercial | Plan de soporte y estabilizacion</span>
             </div>
             <span class="slide-number">05</span>
         </div>
 
         <div class="slide-content">
-            <h2 class="slide-title">Dream team</h2>
-            <p class="slide-subtitle">Profesionales dedicados a tu éxito</p>
+            <h2 class="slide-title">Plan de Soporte y Estabilizacion</h2>
+            <p class="slide-subtitle">Correcciones y mejoras tecnicas para fortalecer experiencia de usuario y administracion del sitio</p>
 
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;flex:1;margin-top:24px;padding:0 20px;">
-                <!-- SAMUEL GIUBI -->
-                <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:rgba(82,40,131,0.06);border-radius:10px;border-left:4px solid var(--lila-principal);transition:all 0.3s ease;"
-                     onmouseover="this.style.background='rgba(82,40,131,0.12)';this.style.transform='translateX(4px)';"
-                     onmouseout="this.style.background='rgba(82,40,131,0.06)';this.style.transform='translateX(0)';">
-                    <div style="width:8px;height:8px;border-radius:50%;background:var(--lila-principal);margin-top:4px;flex-shrink:0;"></div>
-                    <div>
-                        <h4 style="color:var(--lila-principal);font-size:0.95em;font-weight:800;margin:0 0 4px 0;">Samuel Giubi</h4>
-                        <p style="font-size:0.82em;color:var(--texto-secundario);margin:0;font-weight:600;">Director General</p>
+            <div style="display:grid;grid-template-columns:1.1fr 0.9fr;gap:20px;flex:1;">
+                <div style="background:linear-gradient(135deg,rgba(82,40,131,0.06),rgba(238,123,28,0.04));border-radius:12px;padding:20px;border:2px solid rgba(82,40,131,0.12);">
+                    <h3 style="color:var(--lila-principal);font-size:1em;margin-bottom:10px;">Acciones en ejecucion</h3>
+                    <p style="font-size:0.84em;line-height:1.65;color:var(--texto-principal);margin-bottom:12px;">
+                        Estamos incorporando correcciones y optimizaciones que mejoran rendimiento comercial y experiencia del usuario final.
+                    </p>
+                    <div class="comparison-item"><div class="check purple">✓</div><span>Optimizacion de comparadores y carruseles para consistencia visual.</span></div>
+                    <div class="comparison-item"><div class="check purple">✓</div><span>Ajustes de checkout: visualizacion de mapas y carga de sucursales.</span></div>
+                    <div class="comparison-item"><div class="check purple">✓</div><span>Mejoras en panel administrativo para imagenes, pop-ups y cupones.</span></div>
+                    <div class="comparison-item"><div class="check purple">✓</div><span>Implementacion de reCAPTCHA para registros limpios y antispam.</span></div>
+                    <div class="comparison-item"><div class="check purple">✓</div><span>Actualizacion de contenido clave para edicion simple y precisa.</span></div>
+
+                    <div style="margin-top:12px;padding:10px 12px;background:white;border-radius:10px;border:1px solid rgba(82,40,131,0.14);font-size:0.8em;line-height:1.6;">
+                        <strong style="color:var(--lila-principal);">Compromiso:</strong> estas acciones ya estan planificadas.<br>
+                        <strong style="color:var(--naranja-base);">Entrega:</strong> dentro de la semana, con enfoque en estabilidad y mejora continua.
                     </div>
                 </div>
 
-                <!-- GISELLE GINES -->
-                <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:rgba(238,123,28,0.06);border-radius:10px;border-left:4px solid var(--naranja-base);transition:all 0.3s ease;"
-                     onmouseover="this.style.background='rgba(238,123,28,0.12)';this.style.transform='translateX(4px)';"
-                     onmouseout="this.style.background='rgba(238,123,28,0.06)';this.style.transform='translateX(0)';">
-                    <div style="width:8px;height:8px;border-radius:50%;background:var(--naranja-base);margin-top:4px;flex-shrink:0;"></div>
-                    <div>
-                        <h4 style="color:var(--naranja-base);font-size:0.95em;font-weight:800;margin:0 0 4px 0;">Giselle Ginés</h4>
-                        <p style="font-size:0.82em;color:var(--texto-secundario);margin:0;font-weight:600;">Directora de Proyectos</p>
+                <div style="display:flex;flex-direction:column;gap:12px;justify-content:center;">
+                    <div class="highlight-box" style="padding:18px 20px;">
+                        <h3 style="margin-bottom:6px;">Prioridad</h3>
+                        <p style="font-size:1em;font-weight:700;">Estabilizacion UX + operativa</p>
+                    </div>
+                    <div class="highlight-box" style="padding:18px 20px;">
+                        <h3 style="margin-bottom:6px;">Estado</h3>
+                        <p style="font-size:1em;font-weight:700;">En curso - entrega semanal</p>
                     </div>
                 </div>
-
-                <!-- GIOVANNI BOCCIA -->
-                <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:rgba(82,40,131,0.06);border-radius:10px;border-left:4px solid var(--lila-principal);transition:all 0.3s ease;"
-                     onmouseover="this.style.background='rgba(82,40,131,0.12)';this.style.transform='translateX(4px)';"
-                     onmouseout="this.style.background='rgba(82,40,131,0.06)';this.style.transform='translateX(0)';">
-                    <div style="width:8px;height:8px;border-radius:50%;background:var(--lila-principal);margin-top:4px;flex-shrink:0;"></div>
-                    <div>
-                        <h4 style="color:var(--lila-principal);font-size:0.95em;font-weight:800;margin:0 0 4px 0;">Giovanni Boccia</h4>
-                        <p style="font-size:0.82em;color:var(--texto-secundario);margin:0;font-weight:600;">Director Comercial</p>
-                    </div>
-                </div>
-
-                <!-- AYELÉN GINÉS -->
-                <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:rgba(238,123,28,0.06);border-radius:10px;border-left:4px solid var(--naranja-base);transition:all 0.3s ease;"
-                     onmouseover="this.style.background='rgba(238,123,28,0.12)';this.style.transform='translateX(4px)';"
-                     onmouseout="this.style.background='rgba(238,123,28,0.06)';this.style.transform='translateX(0)';">
-                    <div style="width:8px;height:8px;border-radius:50%;background:var(--naranja-base);margin-top:4px;flex-shrink:0;"></div>
-                    <div>
-                        <h4 style="color:var(--naranja-base);font-size:0.95em;font-weight:800;margin:0 0 4px 0;">Ayelén Ginés</h4>
-                        <p style="font-size:0.82em;color:var(--texto-secundario);margin:0;font-weight:600;">Coordinadora General</p>
-                    </div>
-                </div>
-
-                <!-- ANDREA ESPÍNOLA -->
-                <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:rgba(82,40,131,0.06);border-radius:10px;border-left:4px solid var(--lila-principal);transition:all 0.3s ease;grid-column:1 / -1;"
-                     onmouseover="this.style.background='rgba(82,40,131,0.12)';this.style.transform='translateX(4px)';"
-                     onmouseout="this.style.background='rgba(82,40,131,0.06)';this.style.transform='translateX(0)';">
-                    <div style="width:8px;height:8px;border-radius:50%;background:var(--lila-principal);margin-top:4px;flex-shrink:0;"></div>
-                    <div>
-                        <h4 style="color:var(--lila-principal);font-size:0.95em;font-weight:800;margin:0 0 4px 0;">Andrea Espínola</h4>
-                        <p style="font-size:0.82em;color:var(--texto-secundario);margin:0;font-weight:600;">Líder de Gestión y Proyectos Web</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="highlight-box" style="padding:16px 20px;margin-top:28px;text-align:center;">
-                <p style="font-size:0.8em;margin:0;line-height:1.6;"><strong>Tu equipo de Porta</strong> está aquí para garantizar el éxito de tu proyecto Sueñolar con dedicación, precisión y compromiso total.</p>
             </div>
         </div>
 
-        <div class="slide-footer">Sueñolar | Dream Team | porta.com.py</div>
+        <div class="slide-footer">RDC | Soporte y Estabilizacion | porta.com.py</div>
     </div>
 
     <!-- ====================================================
-         SLIDE 5: AGENDA DE CONSULTAS
+         SLIDE NUEVO: PROPUESTAS DE MEJORAS
          ==================================================== -->
     <div class="slide">
         <div class="slide-header">
             <div class="slide-header-left">
                 <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Sueñolar | Agenda de Consultas</span>
+                <span class="slide-header-text">Ruben Dario Comercial | Evolucion recomendada</span>
             </div>
             <span class="slide-number">06</span>
         </div>
 
         <div class="slide-content">
-            <h2 class="slide-title">Agenda de Hoy</h2>
-            <p class="slide-subtitle">Temas a revisar en esta reunión de onboarding</p>
+            <h2 class="slide-title">Evolucion recomendada</h2>
+            <p class="slide-subtitle">Siguientes mejoras para escalar conversion, confianza y performance del eCommerce</p>
 
-            <ul class="lista-items" style="flex:1;">
-                <li>Capacitación sobre el uso del panel de administración</li>
-                <li>Beneficios y funcionalidades disponibles actualmente en la web</li>
-                <li>Funcionalidades disponibles que aún no se están utilizando o que podrían explorarse</li>
-                <li>Integraciones actuales entre Sueñolar y Porta</li>
-                <li>Automatizaciones de procesos existentes y cron jobs</li>
-                <li>Alcance del contrato y del presupuesto actual</li>
-                <li>Qué funcionalidades o desarrollos se consideran adicionales y tienen costo</li>
-                <li>Cómo canalizar consultas o reclamos con el equipo</li>
-            </ul>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1;">
+                <div class="feature-module"><h4>🔎 Buscador inteligente</h4><p>Autocompletado, sugerencias y filtros avanzados para acelerar la busqueda.</p></div>
+                <div class="feature-module"><h4>🖼️ Paginas de producto optimizadas</h4><p>Imagenes de alta calidad, informacion clara y reseñas de clientes.</p></div>
+                <div class="feature-module"><h4>🛒 Checkout optimizado</h4><p>Compra como invitado y pasos de pago claros para reducir abandono.</p></div>
+                <div class="feature-module"><h4>⚡ Rendimiento mobile</h4><p>Mejora de velocidad y experiencia en dispositivos moviles.</p></div>
+                <div class="feature-module"><h4>🔐 Confianza del usuario</h4><p>Integrar testimonios, sellos de seguridad y garantias visibles.</p></div>
+                <div class="feature-module"><h4>📈 Conversion continua</h4><p>Iteracion mensual guiada por datos de comportamiento y embudo.</p></div>
+            </div>
+
+            <div class="highlight-box" style="margin-top:14px;">
+                <p style="font-size:0.82em;line-height:1.6;margin:0;"><strong>Enfoque recomendado:</strong> resolver fricciones actuales y luego escalar funciones que aumenten conversion y ticket.</p>
+            </div>
         </div>
 
-        <div class="slide-footer">Sueñolar | Agenda de Consultas | porta.com.py</div>
+        <div class="slide-footer">RDC | Evolucion Recomendada | porta.com.py</div>
     </div>
 
     <!-- ====================================================
-         SLIDE 6: AUTOMATIZACIONES Y CRON JOBS
+         SLIDE NUEVO: PREGUNTAS CX
          ==================================================== -->
     <div class="slide">
         <div class="slide-header">
             <div class="slide-header-left">
                 <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Sueñolar | Automatizaciones Actuales</span>
+                <span class="slide-header-text">Ruben Dario Comercial | Preguntas estrategicas</span>
             </div>
             <span class="slide-number">07</span>
         </div>
 
         <div class="slide-content">
-            <h2 class="slide-title">Automatizaciones Actuales</h2>
-            <p class="slide-subtitle">Procesos que se ejecutan automáticamente en tu plataforma</p>
+            <h2 class="slide-title">Preguntas estrategicas</h2>
+            <p class="slide-subtitle">Preguntas para priorizar decisiones de negocio y mejoras UX en RDC</p>
 
-            <div class="tabla-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Proceso</th>
-                            <th>Descripción</th>
-                            <th>Frecuencia</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Nutrición de productos</strong></td>
-                            <td>Actualización automática del catálogo desde ERP</td>
-                            <td>Diariamente a las 1:00 AM</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Nutrición de stock</strong></td>
-                            <td>Sincronización de inventario disponible</td>
-                            <td>Cada 2 horas</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Nutrición de precios</strong></td>
-                            <td>Actualización de lista de precios desde ERP</td>
-                            <td>Cada 2 horas</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Inhabilitación de popups</strong></td>
-                            <td>Desactiva promociones con fecha de fin vencida</td>
-                            <td>Diariamente a las 23:50</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Correos de compra online</strong></td>
-                            <td>Envía confirmaciones a clientes con pago online</td>
-                            <td>Cada 3 minutos</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <div class="highlight-box" style="padding:18px 24px;margin-top:28px;text-align:center;">
-                <p style="font-size:0.82em;margin:0;line-height:1.6;"><strong>Beneficio:</strong> Datos actualizados sin intervención manual, garantizando que tu plataforma siempre muestre información correcta a tus clientes.</p>
-            </div>
+            <ul class="lista-items" style="font-size:0.78em;">
+                <li>¿Que categorias de productos son prioridad comercial hoy para RDC?</li>
+                <li>¿Como podemos mejorar la confianza del usuario en el proceso de pago?</li>
+                <li>¿Que promociones o bundles podrian incentivar mayor conversion?</li>
+                <li>¿Que informacion es clave para que el cliente confie en comprar online?</li>
+            </ul>
         </div>
 
-        <div class="slide-footer">Sueñolar | Automatizaciones de Procesos | porta.com.py</div>
+        <div class="slide-footer">RDC | Preguntas Estrategicas | porta.com.py</div>
     </div>
 
     <!-- ====================================================
-         SLIDE 7: STATUS ACTUAL DEL PROYECTO
+         SLIDES 11-14 REPLICADOS: PRESSHERIMARC
          ==================================================== -->
-    <div class="slide">
-        <div class="slide-header">
-            <div class="slide-header-left">
-                <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Sueñolar | Status del Proyecto</span>
+    <div class="slide hero-separator hero-bg-wapp">
+        <svg class="hero-decor" style="top:50px;right:100px;width:50px;height:50px;" viewBox="0 0 100 100"><path d="M50 0 L62 38 L100 50 L62 62 L50 100 L38 62 L0 50 L38 38 Z" fill="rgba(255,255,255,0.15)"/></svg>
+        <svg class="hero-decor" style="bottom:90px;left:70px;width:35px;height:35px;" viewBox="0 0 100 100"><path d="M50 0 L62 38 L100 50 L62 62 L50 100 L38 62 L0 50 L38 38 Z" fill="rgba(255,255,255,0.12)"/></svg>
+        <svg class="hero-decor" style="top:200px;left:200px;width:80px;height:80px;" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/></svg>
+
+        <div class="hero-content">
+            <div style="display:flex;justify-content:center;margin-bottom:18px;">
+                <div style="height:72px;width:72px;border-radius:18px;background:rgba(255,255,255,0.18);display:flex;align-items:center;justify-content:center;font-size:2.1em;">💬</div>
             </div>
-            <span class="slide-number">08</span>
+            <div class="hero-tagline" style="color:rgba(255,255,255,0.88);">Slide 8</div>
+            <div class="hero-title">WhatsApp como canal<br>de ventas asistidas</div>
+            <p class="hero-desc">Para un retail como RDC, vender electrodomesticos por WhatsApp con carrito nativo permite contacto inmediato, resolucion de dudas y cierre de ventas directo.</p>
         </div>
-
-        <div class="slide-content">
-            <h2 class="slide-title">Status Actual: Segunda Etapa</h2>
-            <p class="slide-subtitle">Trabajos pendientes, integraciones principales y estado del desarrollo</p>
-
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1;">
-                <!-- TRABAJOS PENDIENTES -->
-                <div style="background: rgba(82,40,131,0.05); padding: 20px; border-radius: 12px; border-left: 4px solid var(--lila-principal); border: 2px solid rgba(82,40,131,0.12);">
-                    <h4 style="color:var(--lila-principal); margin-bottom: 14px; font-size: 1.0em; font-weight: 700;">📋 Trabajos Pendientes del Sistema</h4>
-                    <ul style="margin:0;padding-left:20px;font-size:0.88em;color:var(--texto-principal);">
-                        <li style="margin-bottom:10px;"><strong>Escritura de pedidos</strong> - Integración para creación de órdenes en ERP</li>
-                        <li><strong>Pruebas y ajustes</strong> - QA y validaciones según requerimientos</li>
-                    </ul>
-                </div>
-
-                <!-- INTEGRACIONES PRINCIPALES -->
-                <div style="background: rgba(238,123,28,0.05); padding: 20px; border-radius: 12px; border-left: 4px solid var(--naranja-base); border: 2px solid rgba(238,123,28,0.12);">
-                    <h4 style="color:var(--naranja-base); margin-bottom: 14px; font-size: 1.0em; font-weight: 700;">🔗 Integraciones Pendientes</h4>
-                    <ul style="margin:0;padding-left:20px;font-size:0.88em;color:var(--texto-principal);">
-                        <li style="margin-bottom:10px;"><strong>Thinkchat</strong> - WhatsApp para envío de información de pedidos + Nuevas soluciones: Asistente de Ventas IA, Servicio CRM</li>
-                        <li><strong>Salesforce</strong> - En pausa (desarrollo completo, aguardando definiciones del cliente)</li>
-                    </ul>
-                </div>
-
-                <!-- AJUSTES FINALES -->
-                <div style="background: rgba(82,40,131,0.05); padding: 20px; border-radius: 12px; border-left: 4px solid var(--lila-principal); border: 2px solid rgba(82,40,131,0.12);">
-                    <h4 style="color:var(--lila-principal); margin-bottom: 14px; font-size: 1.0em; font-weight: 700;">✅ Ajustes Finales</h4>
-                    <ul style="margin:0;padding-left:20px;font-size:0.88em;color:var(--texto-principal);">
-                        <li style="margin-bottom:10px;"><strong>Puesta en producción</strong> - Integraciones finales en ambiente vivo</li>
-                        <li><strong>Post-producción</strong> - 30 días hábiles de ajustes y soporte</li>
-                    </ul>
-                </div>
-
-                <!-- MÓDULOS EN DESARROLLO -->
-                <div style="background: rgba(238,123,28,0.05); padding: 20px; border-radius: 12px; border-left: 4px solid var(--naranja-base); border: 2px solid rgba(238,123,28,0.12);">
-                    <h4 style="color:var(--naranja-base); margin-bottom: 14px; font-size: 1.0em; font-weight: 700;">⏸️ En Pausa</h4>
-                    <ul style="margin:0;padding-left:20px;font-size:0.88em;color:var(--texto-principal);">
-                        <li><strong>Conectividad ERP</strong> - Alta prioridad (se cerró reunión, pendiente definiciones técnicas finales)</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div class="slide-footer">Sueñolar | Status Segunda Etapa | porta.com.py</div>
-    </div>
-    <!-- ====================================================
-         SLIDE 8: MÓDULOS CONTEMPLADOS
-         ==================================================== -->
-    <div class="slide">
-        <div class="slide-header">
-            <div class="slide-header-left">
-                <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Sueñolar | Módulos Disponibles</span>
-            </div>
-            <span class="slide-number">09</span>
-        </div>
-
-        <div class="slide-content">
-            <h2 class="slide-title">Módulos Contemplados del Proyecto</h2>
-            <p class="slide-subtitle">Funcionalidades adicionales para optimizar tu plataforma</p>
-
-            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;flex:1;">
-                <div class="feature-module">
-                    <h4>🔄 Conectividad ERP</h4>
-                    <p>Lectura de clientes y escritura de pedidos (pausado - reunión realizada)</p>
-                </div>
-                <div class="feature-module">
-                    <h4>🤖 IA vía API</h4>
-                    <p>Requiere contratación de OpenAI por el cliente</p>
-                </div>
-                <div class="feature-module">
-                    <h4>📉 Descuentos Progresivos</h4>
-                    <p>Descuentos porcentuales según volumen</p>
-                </div>
-                <div class="feature-module">
-                    <h4>2️⃣ More for Less</h4>
-                    <p>Promociones tipo 2x1, 3x2, etc.</p>
-                </div>
-                <div class="feature-module">
-                    <h4>🚚 Delivery sin Costo</h4>
-                    <p>Módulo de envíos gratuitos</p>
-                </div>
-                <div class="feature-module">
-                    <h4>🎁 Regalos por Compra</h4>
-                    <p>Obsequios automáticos por monto</p>
-                </div>
-                <div class="feature-module">
-                    <h4>🎟️ Cupones Descuento</h4>
-                    <p>Códigos para cumpleaños y primer registro</p>
-                </div>
-                <div class="feature-module">
-                    <h4>💳 e-Gift Card</h4>
-                    <p>Tarjetas de regalo digitales</p>
-                </div>
-                <div class="feature-module">
-                    <h4>💰 Tigo Money</h4>
-                    <p>Integración de pago Tigo Money</p>
-                </div>
-                <div class="feature-module">
-                    <h4>💳 Pasarela Pagr (Ueno)</h4>
-                    <p>Solución de pago aplicada a Koala</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="slide-footer">Sueñolar | Módulos Disponibles | porta.com.py</div>
     </div>
 
-    <!-- ====================================================
-         SLIDE 9: SERVICIOS CONTRATADOS
-         ==================================================== -->
     <div class="slide">
-        <div class="slide-header">
+        <div class="slide-header whatsapp">
             <div class="slide-header-left">
-                <img src="logotipo_blanco.png" alt="Porta" class="porta-logo-small" style="height:40px;padding:0;background:transparent;width:auto;">
-                <span class="slide-header-text">Sueñolar | Servicios Contratados</span>
+                <img src="logoRDC.png" alt="Ruben Dario Comercial" class="porta-logo-small" style="height:34px;background:white;padding:4px 10px;width:auto;">     
+                <span class="slide-header-text">RDC | Asistente de ventas por WhatsApp</span>
             </div>
-            <span class="slide-number">10</span>
+            <span class="slide-number whatsapp">08</span>
         </div>
+        <div class="slide-content" style="padding:20px 55px;">
+            <h2 class="slide-title whatsapp" style="margin-bottom:10px;">Slide 8: Asistente de ventas por WhatsApp</h2>
 
-        <div class="slide-content">
-            <h2 class="slide-title">Servicios Contratados</h2>
-            <p class="slide-subtitle">Infraestructura y soporte que mantienen tu plataforma</p>
+            <div style="display:flex;align-items:center;justify-content:center;gap:5px;margin-bottom:13px;padding:6px 0;flex-wrap:wrap;">
+                <div style="background:#25D366;color:white;padding:7px 10px;border-radius:8px;text-align:center;font-size:0.58em;font-weight:600;min-width:96px;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact;">💬<br>Cliente escribe<br>por WhatsApp</div>
+                <span style="color:#128C7E;font-size:0.9em;">→</span>
+                <div style="background:#128C7E;color:white;padding:7px 10px;border-radius:8px;text-align:center;font-size:0.58em;font-weight:600;min-width:96px;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact;">🤖<br>IA atiende<br>24/7</div>
+                <span style="color:#128C7E;font-size:0.9em;">→</span>
+                <div style="background:var(--lila-principal);color:white;padding:7px 10px;border-radius:8px;text-align:center;font-size:0.58em;font-weight:600;min-width:96px;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact;">🔍<br>Consulta o<br>busca producto</div>
+                <span style="color:#128C7E;font-size:0.9em;">→</span>
+                <div style="background:var(--naranja-base);color:white;padding:7px 10px;border-radius:8px;text-align:center;font-size:0.58em;font-weight:600;min-width:96px;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact;">🛒<br>Arma carrito<br>(ventas)</div>
+                <span style="color:#128C7E;font-size:0.9em;">→</span>
+                <div style="background:#1565C0;color:white;padding:7px 10px;border-radius:8px;text-align:center;font-size:0.58em;font-weight:600;min-width:96px;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact;">💳<br>Enlace<br>de pago</div>
+                <span style="color:#128C7E;font-size:0.9em;">→</span>
+                <div style="background:var(--verde-check);color:rgb(255, 255, 255);padding:7px 10px;border-radius:8px;text-align:center;font-size:0.58em;font-weight:600;min-width:96px;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact;">✓<br>Resuelto o<br>compra confirmada</div>
+            </div>
 
-            <div style="display:grid;grid-template-columns:1fr;gap:20px;flex:1;margin-top:20px;">
-                <div style="background:linear-gradient(135deg,rgba(82,40,131,0.08),rgba(238,123,28,0.06));border-radius:12px;padding:26px;border:2px solid rgba(82,40,131,0.12);">
-                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-                        <h4 style="font-size:1.15em;color:var(--lila-principal);margin:0;font-weight:700;">🖥️ Hospedaje Web VPS Koala</h4>
-                        <span style="background:var(--naranja-base);color:white;padding:8px 18px;border-radius:20px;font-weight:700;font-size:0.85em;-webkit-print-color-adjust:exact;print-color-adjust:exact;">Gs. 660.000</span>
-                    </div>
-                    <p style="font-size:0.92em;color:var(--texto-principal);margin:0;line-height:1.5;">
-                        Servicio de hospedaje VPS con infraestructura dedicada que garantiza disponibilidad, seguridad y rendimiento óptimo de tu plataforma e-commerce. Incluye mantenimiento e infraestructura de soporte.
-                    </p>
+            <div class="two-columns" style="gap:14px;margin-bottom:11px;">
+                <div style="background:linear-gradient(135deg,rgba(18,140,126,0.06),rgba(37,211,102,0.03));border-radius:12px;padding:13px 16px;border:2px solid rgba(37,211,102,0.14);">
+                    <h3 style="color:var(--whatsapp-dark);font-size:0.88em;font-weight:700;margin-bottom:9px;padding-bottom:6px;border-bottom:2px solid rgba(37,211,102,0.14);">📞 Asistente de Atención al Cliente</h3>
+                    <div class="comparison-item"><div class="check wapp">✓</div><span><strong>Base de conocimientos de tu negocio</strong>: info institucional, servicios, políticas, FAQs</span></div>
+                    <div class="comparison-item"><div class="check wapp">✓</div><span><strong>Atiende autónomamente 24/7</strong> todas las consultas repetitivas</span></div>
+                    <div class="comparison-item"><div class="check wapp">✓</div><span><strong>Escalamiento inteligente</strong>: envía emails, facilita contactos, avisa al equipo</span></div>
+                    <div class="comparison-item"><div class="check wapp">✓</div><span><strong>Panel web</strong>: historial de conversaciones, analítica, encuestas CSAT automáticas</span></div>
+                    <div style="margin-top:7px;font-size:0.7em;color:var(--texto-secundario);font-style:italic;">Para cualquier empresa que reciba consultas por WhatsApp</div>
                 </div>
 
-                <div style="background:linear-gradient(135deg,rgba(82,40,131,0.08),rgba(238,123,28,0.06));border-radius:12px;padding:26px;border:2px solid rgba(82,40,131,0.12);">
-                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-                        <h4 style="font-size:1.15em;color:var(--lila-principal);margin:0;font-weight:700;">🔧 Mantenimiento Web - Paquete 20 horas</h4>
-                        <span style="background:var(--naranja-base);color:white;padding:8px 18px;border-radius:20px;font-weight:700;font-size:0.85em;-webkit-print-color-adjust:exact;print-color-adjust:exact;">Gs. 2.210.000</span>
-                    </div>
-                    <p style="font-size:0.92em;color:var(--texto-principal);margin:0;line-height:1.5;">
-                        Servicio mensual de 20 horas dedicadas a soporte técnico, actualizaciones de seguridad, optimizaciones de performance, corrección de bugs y mejoras generales de tu plataforma.
-                    </p>
+                <div style="background:linear-gradient(135deg,rgba(82,40,131,0.05),rgba(238,123,28,0.04));border-radius:12px;padding:13px 16px;border:2px solid rgba(82,40,131,0.12);">
+                    <h3 style="color:var(--lila-principal);font-size:0.88em;font-weight:700;margin-bottom:9px;padding-bottom:6px;border-bottom:2px solid rgba(82,40,131,0.1);">🛒 Asistente de Ventas IA (E-commerce)</h3>
+                    <div class="comparison-item"><div class="check purple">✓</div><span><strong>Conectado a tu catálogo</strong>: productos, precios, stock, promociones en tiempo real</span></div>
+                    <div class="comparison-item"><div class="check purple">✓</div><span><strong>Arma carritos desde WhatsApp</strong> conversando naturalmente con el cliente</span></div>
+                    <div class="comparison-item"><div class="check purple">✓</div><span><strong>Genera enlace de pago</strong>: el cliente paga sin salir del flujo de WhatsApp</span></div>
+                    <div class="comparison-item"><div class="check purple">✓</div><span><strong>Analítica de ventas</strong>: carritos, conversiones, productos más consultados</span></div>
+                    <div style="margin-top:7px;font-size:0.7em;color:var(--texto-secundario);font-style:italic;">Exclusivo para e-commerce — nativo en tu plataforma Porta</div>
                 </div>
+            </div>
 
-                <div class="highlight-box" style="padding:20px 24px;margin-top:12px;text-align:center;">
-                    <p style="font-size:0.85em;margin:0;line-height:1.6;"><strong>Inversión Total Mensual:</strong> Gs. 2.870.000 + servicios adicionales según necesidad</p>
+            <div style="background:linear-gradient(135deg,#128C7E 0%,#075E54 100%);border-radius:10px;padding:10px 16px;display:flex;align-items:center;gap:14px;-webkit-print-color-adjust:exact;print-color-adjust:exact;">
+                <div style="flex-shrink:0;background:white;border-radius:8px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;font-size:1.1em;">💬</div>
+                <div style="color:white;flex:1;">
+                    <div style="font-size:0.75em;font-weight:700;margin-bottom:2px;">Impacto para RDC</div>
+                    <div style="font-size:0.64em;opacity:0.9;line-height:1.45;">Contacto inmediato • Resolucion de dudas en tiempo real • Carrito nativo • Cierre directo por WhatsApp • Mejor experiencia del cliente y mayor conversion.</div>
                 </div>
             </div>
         </div>
-
-        <div class="slide-footer">Sueñolar | Servicios Contratados | porta.com.py</div>
+        <div class="slide-footer whatsapp">RDC | WhatsApp Ventas Asistidas | porta.com.py</div>
     </div>
+
+    <div class="slide hero-separator hero-bg-converso">
+        <svg class="hero-decor" style="top:55px;right:95px;width:50px;height:50px;" viewBox="0 0 100 100"><path d="M50 0 L62 38 L100 50 L62 62 L50 100 L38 62 L0 50 L38 38 Z" fill="rgba(255,85,0,0.25)"/></svg>
+        <svg class="hero-decor" style="bottom:85px;left:75px;width:32px;height:32px;" viewBox="0 0 100 100"><path d="M50 0 L62 38 L100 50 L62 62 L50 100 L38 62 L0 50 L38 38 Z" fill="rgba(255,255,255,0.1)"/></svg>
+        <svg class="hero-decor" style="top:180px;left:160px;width:90px;height:90px;" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,85,0,0.12)" stroke-width="2"/></svg>
+
+        <div class="hero-content">
+            <div style="display:flex;justify-content:center;margin-bottom:20px;">
+                <div style="background:linear-gradient(135deg,var(--converso-orange),#cc0000);border-radius:16px;padding:10px 28px;display:inline-flex;align-items:center;gap:10px;">
+                    <span style="font-size:1.5em;">💬</span>
+                    <span style="font-size:1.3em;font-weight:900;color:white;letter-spacing:-0.02em;">converso</span>
+                </div>
+            </div>
+            <div class="hero-tagline" style="color:white;">Slide 9</div>
+            <div class="hero-title" style="color:white;">IA aplicada a buscador<br>y recomendaciones</div>
+            <p class="hero-desc">Implementar IA en buscadores y recomendaciones optimiza la experiencia de compra, sugiriendo productos relacionados y facilitando la navegacion.</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="slide-header converso">
+            <div class="slide-header-left">
+                <img src="logoRDC.png" alt="Ruben Dario Comercial" class="porta-logo-small" style="height:34px;background:white;padding:4px 10px;width:auto;">     
+                <span class="slide-header-text">RDC | IA para busqueda y recomendacion</span>
+            </div>
+            <span class="slide-number converso">09</span>
+        </div>
+        <div class="slide-content" style="padding:20px 55px;">
+            <h2 class="slide-title converso" style="margin-bottom:10px;">Slide 9: Inteligencia Artificial en eCommerce</h2>
+
+            <p style="font-size:0.8em;color:var(--texto-secundario);margin-bottom:12px;text-align:center;">IA para entender mejor la intencion del usuario y mostrarle productos relevantes con menos friccion.</p>
+
+            <div class="two-columns" style="gap:10px;margin-bottom:10px;">
+                <div style="background:rgba(239,68,68,0.04);border:2px solid rgba(239,68,68,0.12);border-radius:12px;padding:9px 12px;">
+                    <h3 style="color:#DC2626;font-size:0.85em;font-weight:700;margin-bottom:4px;padding-bottom:2px;border-bottom:2px solid rgba(239,68,68,0.12);">❌ Sin IA aplicada</h3>
+                    <div class="comparison-item" style="margin-bottom:0px;"><div class="check" style="background:rgba(239,68,68,0.1);color:#DC2626;">−</div><span>Busquedas poco precisas y sin ayuda contextual</span></div>
+                    <div class="comparison-item" style="margin-bottom:0px;"><div class="check" style="background:rgba(239,68,68,0.1);color:#DC2626;">−</div><span>Recomendaciones genericas con menor relevancia</span></div>
+                    <div class="comparison-item" style="margin-bottom:0px;"><div class="check" style="background:rgba(239,68,68,0.1);color:#DC2626;">−</div><span>Mayor esfuerzo del usuario para encontrar lo que necesita</span></div>
+                    <div class="comparison-item" style="margin-bottom:0;padding-bottom:0;"><div class="check" style="background:rgba(239,68,68,0.1);color:#DC2626;">−</div><span>Menor aprovechamiento del trafico y la intencion de compra</span></div>
+                </div>
+
+                <div style="background:rgba(255,85,0,0.04);border:2px solid rgba(255,85,0,0.14);border-radius:12px;padding:9px 12px;">
+                    <h3 style="color:var(--converso-orange);font-size:0.85em;font-weight:700;margin-bottom:4px;padding-bottom:2px;border-bottom:2px solid rgba(255,85,0,0.14);">✅ Con IA en buscador y recomendacion</h3>
+                    <div class="comparison-item" style="margin-bottom:0px;"><div class="check orange">✓</div><span><strong>Autocompletado inteligente</strong> para busquedas mas rapidas.</span></div>
+                    <div class="comparison-item" style="margin-bottom:0px;"><div class="check orange">✓</div><span><strong>Recomendaciones relacionadas</strong> segun interes y navegacion.</span></div>
+                    <div class="comparison-item" style="margin-bottom:0px;"><div class="check orange">✓</div><span><strong>Mejor descubrimiento</strong> de productos y categorias clave.</span></div>
+                    <div class="comparison-item" style="margin-bottom:0px;"><div class="check orange">✓</div><span><strong>Experiencia mas fluida</strong> en desktop y mobile.</span></div>
+                    <div class="comparison-item" style="margin-bottom:0;padding-bottom:0;"><div class="check orange">✓</div><span><strong>Mayor conversion</strong> al reducir fricciones en el recorrido.</span></div>
+                </div>
+            </div>
+
+            <div class="three-columns" style="gap:10px;margin-bottom:11px;">
+                <div class="feature-module converso">
+                    <h4>🔍 Autocompletado <span class="module-badge converso">Busqueda</span></h4>
+                    <p>Sugerencias instantaneas segun termino escrito y categorias relacionadas.</p>
+                </div>
+                <div class="feature-module converso">
+                    <h4>🤖 Motor de recomendacion <span class="module-badge converso">IA</span></h4>
+                    <p>Productos sugeridos por afinidad, historial y comportamiento del usuario.</p>
+                </div>
+                <div class="feature-module converso">
+                    <h4>📈 Ranking de interes <span class="module-badge converso">Datos</span></h4>
+                    <p>Identificacion de productos mas buscados y consultas con mayor intencion.</p>
+                </div>
+                <div class="feature-module converso">
+                    <h4>🧭 Navegacion asistida <span class="module-badge converso">UX</span></h4>
+                    <p>Atajos a categorias y filtros recomendados segun contexto de busqueda.</p>
+                </div>
+                <div class="feature-module converso">
+                    <h4>⚡ Performance de consulta <span class="module-badge converso">Velocidad</span></h4>
+                    <p>Resultados mas rapidos y precisos para acelerar decisiones de compra.</p>
+                </div>
+                <div class="feature-module converso">
+                    <h4>🛍️ Cross-sell inteligente <span class="module-badge orange">Conversion</span></h4>
+                    <p>Sugerencias complementarias para elevar ticket promedio sin friccion.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box converso" style="padding:11px 16px;">
+                <p style="font-size:0.8em;margin:0;"><strong>IA aplicada al eCommerce de RDC</strong>: mejor descubrimiento de producto, mas relevancia y una compra mas simple para el usuario final.</p>
+            </div>
+        </div>
+        <div class="slide-footer converso">RDC | IA en Buscador y Recomendacion | porta.com.py</div>
+    </div>
+
     <!-- ====================================================
          SLIDE 10: CIERRE
          ==================================================== -->
@@ -1677,18 +1768,16 @@
         <svg class="hero-decor" style="top:220px;right:70px;width:75px;height:75px;" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2"/></svg>
 
         <div class="cover-content">
-            <img src="suenolar.png" alt="Sueñolar" class="cover-logo">
+            <img src="logoRDC.png" alt="Ruben Dario Comercial" class="cover-logo"> 
 
             <div style="margin-bottom:16px;">
                 <span class="amber-badge">Vamos Juntos</span>
             </div>
 
-            <h1 class="cover-title">Tu éxito es nuestro objetivo</h1>
+            <h1 class="cover-title">Tu éxito, nuestro objetivo</h1>
 
             <p class="cover-subtitle" style="max-width:700px;margin:0 auto 20px;font-size:0.95em;">
-                Un equipo dedicado, coordinado y comprometido<br>
-                con tu proyecto Sueñolar<br>
-                Porta Solutions | 2026
+                Un equipo dedicado, coordinado y comprometido con tu proyecto
             </p>
 
             <!-- RESUMEN PILLS -->
@@ -1703,10 +1792,6 @@
                     <span>🎯</span> Compromiso total
                 </div>
             </div>
-
-            <p style="font-size:0.85em;color:rgba(255,255,255,0.8);margin-top:20px;font-style:italic;">
-                Luz, Analia, Andrea y Ayelen están aquí para garantizar tu éxito
-            </p>
 
             <p style="font-size:0.72em;color:rgba(255,255,255,0.5);margin-top:16px;">Tu proyecto, nuestro compromiso — porta.</p>
         </div>
